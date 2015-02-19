@@ -15,21 +15,7 @@ JACK DALESKE
   3. A good book
 
 
-JORDAN DANIELS
-.Age
-- 26
-.Height
-- 5'11
-.Favorite Food
-- Nutella
-.Ideal First Date
-- "Jumping in the car with no plans, and finding random adventures in the city."
-.Player Position
--Fly Half/Scrum Half
-.Three things you couldn't live without
-- 1.Music
-  2. Physical
-  3. Traveling
+
 
 PARKER STOCKMAN
 .Age
@@ -79,21 +65,7 @@ JACKSON BILLER
   2. Tablet
   3. Car
 
-Eric Berndt
-.Age
--34
-.Height
--5'10
-.Favorite Food
--Chicken Adobo
-.Ideal First Date
--"Start with dinner and intimate conversation. Finish the night off with theatre and dancing.
-.Player Position
--Open Side Flanker
-.Three things you couldn't live without
-- 1. Books
-  2. Family
-  3. Friends
+
 
 Robert Gable
 .Age
