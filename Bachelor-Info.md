@@ -16,23 +16,6 @@ JACK DALESKE
 
 
 
-
-PARKER STOCKMAN
-.Age
--30
-.Height
--6'1
-.Favorite Food
--Mac & Cheese
-.Ideal First Date
--"It's Halloween. We both dress in not sexy but funny costumes, and we go to Zombie Lazer Tag. Afterwards we go for some late night coffee."
-.Player Position
--Prop
-.Three things you couldn't live without
-- 1. Literature
-  2. My Onesie
-  3. Teddy Ruxpin
-
 ANTHONY RYAN
 .Age
 -27
