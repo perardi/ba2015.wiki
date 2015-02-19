@@ -110,19 +110,3 @@ Robert Gable
 - 1. Vodka
   2. Public transit
   3. Bad decisions
-
-JOSHUA RESTRICK
-.Age
--32
-.Height
--6'1
-.Favorite Food
--Sushi
-.Ideal First Date
--"Line dancing at Charlie's!"
-.Player Position
--Lock
-.Three things you couldn't live without
-- 1. Travel
-  2. Dogs
-  3. Garth Brooks
